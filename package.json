@@ -1,0 +1,14 @@
+{
+  "name": "codeibge",
+  "version": "1.0.0",
+  "description": "Read CEPs from CSV, fetch IBGE codes from ViaCEP, generate Oracle UPDATE SQL",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "run": "node src/index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
